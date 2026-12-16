@@ -1,0 +1,3 @@
+VAR UltimaFecha = MAX ( Cartera[fecha_corte] )
+RETURN
+    CALCULATE ( SUM ( Cartera[saldo_capital] ), Cartera[fecha_corte] = UltimaFecha, Cartera[dias_atraso] > 30 )
